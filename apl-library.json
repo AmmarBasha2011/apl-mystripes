@@ -1,20 +1,20 @@
 {
-  "name": "mystripes",
-  "package": "mystripes",
-  "version": "1.0.0",
-  "title": "مكتبة mystripes للغة APL",
-  "description": "مكتبة mystripes للغة APL. كلمات عربية للغة APL تلف حزمة mystripes.",
-  "entry": "mystripes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mystripes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mystripes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mystripes"
+ "name": "mystripes",
+ "package": "mystripes",
+ "version": "1.0.0",
+ "title": "مكتبة mystripes للغة APL",
+ "description": "رسم خطوط المناخ من سلاسل زمنية محلية بأسماء عربية: بناء البيانات ورسمها.",
+ "entry": "mystripes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mystripes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mystripes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mystripes"
 }
